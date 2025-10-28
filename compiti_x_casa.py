@@ -5,7 +5,9 @@ meme_dict = {
             "LOL": "Una risposta comune a qualcosa di divertente",
             "SHEESH": "leggera disapprovazione",
             "CREEPY": "spaventoso, inquietante",
-            "PARA": "preoccuparsi per qualcosa, paranoiarsi"
+            "PARA": "preoccuparsi per qualcosa, paranoiarsi",
+            "LMAO": "laughing My Ass Off (sto morendo dal ridere)":
+            "ON FIRE": "andare fortissimo"
             }
 
 
@@ -19,3 +21,14 @@ if parola in meme_dict.keys():
 else:
     print("la parola non è stata trovata")
     # Cosa fare se la parola non è stata trovata?
+
+
+
+            
+#NON
+#MI
+#ROCORDO
+#COSA
+#DOVEVO
+#FARE
+
